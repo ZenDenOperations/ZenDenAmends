@@ -62,6 +62,52 @@
 			<notes>If ever your Magic rating changes, you must remove and re-add this quality to ensure your power points are properly calculated.</notes>
 		</quality>
 		<quality>
+			<id>6148a01f-73b0-40be-a44e-fb9063a93fe7</id>
+			<name>Mentor's Mask (Adept Bonus)</name>
+			<karma>0</karma>
+			<category>Positive</category>
+			<contributetolimit>False</contributetolimit>
+			<bonus>
+				<adeptpowerpoints>1</adeptpowerpoints>
+			</bonus>
+			<required>
+				<allof>
+					<quality>Mentor Spirit</quality>
+					<quality>Mystic Adept</quality>
+				</allof>
+			</required>
+			<forbidden>
+				<oneof>
+					<quality>Mentor's Mask (Magician Bonus)</quality>
+				</oneof>
+			</forbidden>
+			<source>FA</source>
+			<page>182</page>
+		</quality>
+		<quality>
+			<id>05334851-ff71-426d-bab6-4d5a8934c74c</id>
+			<name>Mentor's Mask (Magician Bonus)</name>
+			<karma>0</karma>
+			<category>Positive</category>
+			<contributetolimit>False</contributetolimit>
+			<bonus>
+				<drainvalue>-1</drainvalue>
+			</bonus>
+			<required>
+				<allof>
+					<quality>Mentor Spirit</quality>
+					<quality>Mystic Adept</quality>
+				</allof>
+			</required>
+			<forbidden>
+				<oneof>
+					<quality>Mentor's Mask (Adept Bonus)</quality>
+				</oneof>
+			</forbidden>
+			<source>FA</source>
+			<page>182</page>
+		</quality>
+		<quality>
 			<!--Beast Bond-->
 			<id>a81256b2-ff3e-4367-84fa-e812eeaf7364</id>
 			<name>Beast Bond</name>
@@ -1744,8 +1790,8 @@
 				</oneof>
 			</required>
 			<bonus>
-        		<essencemax>1</essencemax>
-      		</bonus>
+				<essencemax>1</essencemax>
+			</bonus>
 			<source>ZDR</source>
 			<page>1</page>
 		</quality>
@@ -1776,8 +1822,8 @@
 				</oneof>
 			</required>
 			<bonus>
-        		<essencemax>1</essencemax>
-      		</bonus>
+				<essencemax>1</essencemax>
+			</bonus>
 			<source>ZDR</source>
 			<page>1</page>
 		</quality>

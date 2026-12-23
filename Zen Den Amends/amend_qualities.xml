@@ -177,6 +177,14 @@
 			</required>
 		</quality>
 		<quality>
+			<name>Mentor's Mask</name>
+			<forbidden>
+				<oneof>
+					<quality>Mystic Adept</quality>
+				</oneof>
+			</forbidden>
+		</quality>
+		<quality>
 			<!-- SINner (Corporate) -->
 			<id>e00623e1-54b0-4a91-b234-3c7e141deef4</id>
 			<karma>-5</karma>
