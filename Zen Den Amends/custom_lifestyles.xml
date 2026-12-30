@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <!--This file is part of Chummer5a.
 
     Chummer5a is free software: you can redistribute it and/or modify
@@ -19,591 +18,651 @@
     https://github.com/chummer5a/chummer5a
 -->
 <chummer>
-  <categories>
-    <category>Stables</category>
-    <category>Enhanced Medical Services</category>
-  </categories>
-  <qualities>
-    <quality>
-      <id>e1734ee0-9b02-421b-b62c-6fb3c9b4c084</id>
-      <name>Stables (Street)</name>
-      <category>Stables</category>
-      <lp>1</lp>
-      <allowed>Street,Squatter,Low,Medium,High,Luxury</allowed>
-      <bonus>
-        <selecttext />
-      </bonus>
-      <source>SR5</source>
-      <cost>0</cost>
-      <page>0</page>
-    </quality>
-    <quality>
-      <id>28b7001a-f2d9-4758-a1a0-54f22ff5a210</id>
-      <name>Stables (Squatter)</name>
-      <category>Stables</category>
-      <lp>1</lp>
-      <allowed>Squatter,Low,Medium,High,Luxury</allowed>
-      <bonus>
-        <selecttext />
-      </bonus>
-      <source>SR5</source>
-      <cost>50</cost>
-      <page>0</page>
-    </quality>
-    <quality>
-      <id>1a1c69ec-20a6-42e6-b84e-760f2d7f69ec</id>
-      <name>Stables (Low)</name>
-      <category>Stables</category>
-      <lp>1</lp>
-      <allowed>Low,Medium,High,Luxury</allowed>
-      <bonus>
-        <selecttext />
-      </bonus>
-      <source>SR5</source>
-      <cost>200</cost>
-      <page>0</page>
-    </quality>
-    <quality>
-      <id>1d1236b8-63b1-48c2-8c3a-d16266b97eff</id>
-      <name>Stables (Medium)</name>
-      <category>Stables</category>
-      <lp>1</lp>
-      <allowed>Medium,High,Luxury</allowed>
-      <bonus>
-        <selecttext />
-      </bonus>
-      <source>SR5</source>
-      <cost>500</cost>
-      <page>0</page>
-    </quality>
-    <quality>
-      <id>f4aa30b2-71f1-4805-a421-11d330114731</id>
-      <name>Stables (High)</name>
-      <category>Stables</category>
-      <lp>1</lp>
-      <allowed>High,Luxury</allowed>
-      <bonus>
-        <selecttext />
-      </bonus>
-      <source>SR5</source>
-      <cost>1000</cost>
-      <page>0</page>
-    </quality>
-    <quality>
-      <id>1e84980c-7d00-4669-9dc8-771a47d2ab7c</id>
-      <name>Stables (Luxury)</name>
-      <category>Stables</category>
-      <lp>1</lp>
-      <allowed>Luxury</allowed>
-      <bonus>
-        <selecttext />
-      </bonus>
-      <source>SR5</source>
-      <cost>2000</cost>
-      <page>0</page>
-    </quality>
-    <quality>
-      <id>0eb2a3ae-f74d-4133-b2a1-45578d268c7f</id>
-      <name>Stables (Specialized)</name>
-      <category>Stables</category>
-      <lp>1</lp>
-      <bonus>
-        <selecttext />
-      </bonus>
-      <source>SR5</source>
-      <cost>10000</cost>
-      <page>0</page>
-    </quality>
-    <quality>
-      <id>acb1c201-5fc4-4e74-adf2-7ea8570b0507</id>
-      <name>DocWagon Contract, Basic (Enhanced Medical Services I)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>4500 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>c2a38e8a-1b46-4dc4-8b76-e4c173b422c4</id>
-      <name>DocWagon Contract, Basic (Enhanced Medical Services II)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>4000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>474eeac0-e1b2-4b1c-adb3-49a961568d1c</id>
-      <name>DocWagon Contract, Basic (Enhanced Medical Services III)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>3500 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>b3d0b9f0-a1b2-49bc-82b5-ebf01629180d</id>
-      <name>DocWagon Contract, Basic (Enhanced Medical Services IV)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>3000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>392d1aba-9457-43f8-a774-cff900f28fa1</id>
-      <name>DocWagon Contract, Basic (Enhanced Medical Services V)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>2500 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>af6d38f3-696f-43ed-8487-ee9f3a23d9b8</id>
-      <name>DocWagon Contract, Basic (Enhanced Medical Services VI)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>2000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>9725614e-d81e-4053-90d4-d5d8ab65f37e</id>
-      <name>DocWagon Contract, Gold (Enhanced Medical Services I)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>22500 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>f011faba-f4a9-4463-a14f-82c03863f06e</id>
-      <name>DocWagon Contract, Gold (Enhanced Medical Services II)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>20000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>76065672-6bcb-4e6f-b8e2-d1c25485d3af</id>
-      <name>DocWagon Contract, Gold (Enhanced Medical Services III)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>17500 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>3af4723e-e9c6-4ddd-81d4-84ed9110c6ee</id>
-      <name>DocWagon Contract, Gold (Enhanced Medical Services IV)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>15000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>a0ebe779-0b8e-417a-927a-5184c91f8c04</id>
-      <name>DocWagon Contract, Gold (Enhanced Medical Services V)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>12500 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>d5361a53-7a4f-48a4-9dd0-a289424614b5</id>
-      <name>DocWagon Contract, Gold (Enhanced Medical Services VI)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>10000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>2f6cf835-caee-48cd-ac22-eb41b1a3efe0</id>
-      <name>DocWagon Contract, Platinum (Enhanced Medical Services I)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>45000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>d451acde-5270-4a1f-8b33-f86b4f86100f</id>
-      <name>DocWagon Contract, Platinum (Enhanced Medical Services II)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>40000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>de7a91b4-b9f3-40d3-b056-1c1fb236172e</id>
-      <name>DocWagon Contract, Platinum (Enhanced Medical Services III)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>35000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>81b7e5be-36be-43c2-9d2f-316557f08d6f</id>
-      <name>DocWagon Contract, Platinum (Enhanced Medical Services IV)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>30000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>7093013b-a54e-4be1-944b-13031916c025</id>
-      <name>DocWagon Contract, Platinum (Enhanced Medical Services V)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>25000 div 12</cost>
-      <source>SR5</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>7325409f-ce2a-47f2-9d1b-019f7ee2842b</id>
-      <name>DocWagon Contract, Platinum (Enhanced Medical Services VI)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>20000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>88e29804-cc42-4090-9787-eeba72522f35</id>
-      <name>DocWagon Contract, Super-Platinum (Enhanced Medical Services I)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>90000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>b1eebd77-4de0-439d-9308-b5f5f925419e</id>
-      <name>DocWagon Contract, Super-Platinum (Enhanced Medical Services II)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>80000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>7edd1256-0e63-449f-b4c5-b8482ae358ca</id>
-      <name>DocWagon Contract, Super-Platinum (Enhanced Medical Services III)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>70000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>5ba11a90-662f-4948-87c3-aa8752dfe104</id>
-      <name>DocWagon Contract, Super-Platinum (Enhanced Medical Services IV)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>60000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>c3907ad9-381b-4d4e-a9f3-bef1a4ffbe7d</id>
-      <name>DocWagon Contract, Super-Platinum (Enhanced Medical Services V)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>50000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>265b5626-b5be-4513-938f-fe17ad6d84e6</id>
-      <name>DocWagon Contract, Super-Platinum (Enhanced Medical Services VI)</name>
-      <category>Enhanced Medical Services</category>
-      <lp>0</lp>
-      <cost>40000 div 12</cost>
-      <source>ZDR</source>
-      <page>450</page>
-    </quality>
-    <quality>
-      <id>57119c1d-8d9c-4f0a-aded-07764239b443</id>
-      <name>Additional Funds</name>
-      <category>Positive</category>
-      <lp>0</lp>
-      <allowed>Low, Medium, High</allowed>
-      <cost>-1000</cost>
-	  <limit>25</limit>
-      <source>ZDR</source>
-      <page>1</page>
-      <required>
-        <allof>
-          <characterquality>Additional Funds</characterquality>
-        </allof>
-      </required>
-    </quality>
-    <quality>
-      <id>ff1e7256-8ec7-4f71-8de3-e0f74060ba4a</id>
-      <name>Garage (Boat (Body 11 or higher))</name>
-      <category>Entertainment - Asset</category>
-      <lp>2</lp>
-      <cost>1500</cost>
-      <allowed>High,Luxury</allowed>
-      <allowmultiple />
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>677b3688-60c4-4cea-b9dc-bf4a16849764</id>
-      <name>Cramped Garage (Boat (Body 11 or higher))</name>
-      <category>Entertainment - Asset</category>
-      <lp>2</lp>
-      <cost>1350</cost>
-      <allowed>High,Luxury</allowed>
-      <allowmultiple />
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>25b5f277-f0cc-471b-ae16-c95d3066c283</id>
-      <name>Personal runway for non-Vtol</name>
-      <category>Entertainment - Asset</category>
-      <lp>1</lp>
-      <cost>2000</cost>
-      <allowed>Luxury</allowed>
-      <allowmultiple />
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>b53260a9-12f3-401d-9cf7-db8a975e4f79</id>
-      <name>Personal ManaLine (R1)</name>
-      <category>Entertainment - Asset</category>
-      <lp>2</lp>
-      <cost>2500</cost>
-      <allowed>Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>2ef144c5-5810-440c-85f5-5d497ecd75a4</id>
-      <name>Personal ManaLine (R2)</name>
-      <category>Entertainment - Asset</category>
-      <lp>3</lp>
-      <cost>5000</cost>
-      <allowed>High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>e12bc78d-72d9-4a2d-bd43-cdf747a56cd2</id>
-      <name>Personal ManaLine (R3)</name>
-      <category>Entertainment - Asset</category>
-      <lp>3</lp>
-      <cost>10000</cost>
-      <allowed>Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>3cfa5341-d58d-4151-9e51-fd8cc8880e06</id>
-      <name>Resonance Well (R1)</name>
-      <category>Entertainment - Asset</category>
-      <lp>2</lp>
-      <cost>2500</cost>
-      <allowed>Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>c372db81-59f2-4e1d-a01d-7ddf509820a0</id>
-      <name>Resonance Well (R2)</name>
-      <category>Entertainment - Asset</category>
-      <lp>3</lp>
-      <cost>5000</cost>
-      <allowed>High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>666fc13e-9f50-4a1d-b7fc-638d8d9ee753</id>
-      <name>Resonance Well (R3)</name>
-      <category>Entertainment - Asset</category>
-      <lp>3</lp>
-      <cost>10000</cost>
-      <allowed>Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>1dfab628-4cc3-46e9-8184-ac0dee9e00af</id>
-      <name>Feng Shui (R1)</name>
-      <category>Entertainment - Asset</category>
-      <lp>2</lp>
-      <cost>2500</cost>
-      <allowed>Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>d8c0b30b-c465-45a5-b991-87969e3d72e1</id>
-      <name>Feng Shui (R2)</name>
-      <category>Entertainment - Asset</category>
-      <lp>3</lp>
-      <cost>5000</cost>
-      <allowed>High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>de04771b-f88b-4344-8bfc-dd5ae5790545</id>
-      <name>Feng Shui (R3)</name>
-      <category>Entertainment - Asset</category>
-      <lp>3</lp>
-      <cost>10000</cost>
-      <allowed>Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>e06e2768-0ed4-46c1-b80f-18e6248d7667</id>
-      <name>Astral repellant</name>
-      <category>Entertainment - Asset</category>
-      <lp>2</lp>
-      <cost>2000</cost>
-      <allowed>Low,Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>faedb301-1c63-4dab-9435-40e2d62941d4</id>
-      <name>Free Access</name>
-      <category>Entertainment - Asset</category>
-      <lp>2</lp>
-      <cost>2000</cost>
-      <allowed>Low,Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>bfb566df-3ec4-4912-b8b7-a31afba71cbc</id>
-      <name>Friendly Neighbours</name>
-      <category>Entertainment - Asset</category>
-      <lp>1</lp>
-      <allowed>Street,Squatter,Low,Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>9ea321bb-3ea5-422f-b606-9b195464a341</id>
-      <name>Critter Friendly Adaptation</name>
-      <category>Entertainment - Asset</category>
-      <lp>1</lp>
-      <cost>1000</cost>
-      <allowed>Street,Squatter,Low,Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>
-    <quality>
-      <id>e420cb4d-6415-4624-a133-6b27c9452d34</id>
-      <name>Well made</name>
-      <category>Entertainment - Asset</category>
-      <lp>1</lp>
-      <allowed>Medium,High,Luxury</allowed>
-      <source>ZDR</source>
-      <page>1</page>
-    </quality>	
-	<quality>
-      <id>72e13f07-4582-4c4e-935b-5c0938ad899a</id>
-      <name>Trust Fund</name>
-      <category>Positive</category>
-      <lp>0</lp>
-      <allowed>Low, Medium, High</allowed>
-      <multiplier>-100</multiplier>
-      <required>
-        <oneof>
-          <characterquality>Trust Fund I</characterquality>
-          <characterquality>Trust Fund II</characterquality>
-          <characterquality>Trust Fund III</characterquality>
-          <characterquality>Trust Fund IV</characterquality>
-        </oneof>
-      </required>
-      <source>RF</source>
-      <page>151</page>
-    </quality>
-	<quality>
-      <id>e0297b67-eece-4d36-838c-0b6a34fb70be</id>
-      <name>BTB Luxury Lifestyle Discount (90)</name>
-      <category>Positive</category>
-      <lp>0</lp>
-      <cost>-90000</cost>
-      <required>
-        <allof>
-          <lifestyle>Luxury</lifestyle>
-        </allof>
-      </required>
-      <source>BTB</source>
-      <page>164</page>
-    </quality>
-    <quality>
-      <id>645af9ea-e9c8-46f1-b501-7fc1a9888a8a</id>
-      <name>BTB High Lifestyle Discount (5)</name>
-      <category>Positive</category>
-      <lp>0</lp>
-      <cost>-5000</cost>
-      <required>
-        <allof>
-          <lifestyle>High</lifestyle>
-        </allof>
-      </required>
-      <source>BTB</source>
-      <page>164</page>
-    </quality>
-    <quality>
-      <id>32291978-a1ae-4cfe-9abc-679cd7ffdeba</id>
-      <name>BTB Medium Lifestyle Discount (3)</name>
-      <category>Positive</category>
-      <lp>0</lp>
-      <cost>-3000</cost>
-      <required>
-        <allof>
-          <lifestyle>Medium</lifestyle>
-        </allof>
-      </required>
-      <source>BTB</source>
-      <page>164</page>
-    </quality>
-    <quality>
-      <id>15acae08-d0c6-4911-9ffc-beac60ef7f21</id>
-      <name>BTB Low Lifestyle Discount (2)</name>
-      <category>Positive</category>
-      <lp>0</lp>
-      <cost>-1500</cost>
-      <required>
-        <allof>
-          <lifestyle>Low</lifestyle>
-        </allof>
-      </required>
-      <source>BTB</source>
-      <page>164</page>
-    </quality>
-    <quality>
-      <id>e231dc1f-9f1f-4370-8bc6-712c849ce6fa</id>
-      <name>BTB Squatter Lifestyle Discount (90)</name>
-      <category>Positive</category>
-      <lp>0</lp>
-      <cost>-500</cost>
-      <required>
-        <allof>
-          <lifestyle>Squatter</lifestyle>
-        </allof>
-      </required>
-      <source>BTB</source>
-      <page>164</page>
-    </quality>
- </qualities>
+	<categories>
+		<category>Stables</category>
+		<category>Enhanced Medical Services</category>
+	</categories>
+	<qualities>
+		<quality>
+			<id>e1734ee0-9b02-421b-b62c-6fb3c9b4c084</id>
+			<name>Stables (Street)</name>
+			<category>Stables</category>
+			<lp>1</lp>
+			<allowed>Street,Squatter,Low,Medium,High,Luxury</allowed>
+			<bonus>
+				<selecttext />
+			</bonus>
+			<source>SR5</source>
+			<cost>0</cost>
+			<page>0</page>
+		</quality>
+		<quality>
+			<id>28b7001a-f2d9-4758-a1a0-54f22ff5a210</id>
+			<name>Stables (Squatter)</name>
+			<category>Stables</category>
+			<lp>1</lp>
+			<allowed>Squatter,Low,Medium,High,Luxury</allowed>
+			<bonus>
+				<selecttext />
+			</bonus>
+			<source>SR5</source>
+			<cost>50</cost>
+			<page>0</page>
+		</quality>
+		<quality>
+			<id>1a1c69ec-20a6-42e6-b84e-760f2d7f69ec</id>
+			<name>Stables (Low)</name>
+			<category>Stables</category>
+			<lp>1</lp>
+			<allowed>Low,Medium,High,Luxury</allowed>
+			<bonus>
+				<selecttext />
+			</bonus>
+			<source>SR5</source>
+			<cost>200</cost>
+			<page>0</page>
+		</quality>
+		<quality>
+			<id>1d1236b8-63b1-48c2-8c3a-d16266b97eff</id>
+			<name>Stables (Medium)</name>
+			<category>Stables</category>
+			<lp>1</lp>
+			<allowed>Medium,High,Luxury</allowed>
+			<bonus>
+				<selecttext />
+			</bonus>
+			<source>SR5</source>
+			<cost>500</cost>
+			<page>0</page>
+		</quality>
+		<quality>
+			<id>f4aa30b2-71f1-4805-a421-11d330114731</id>
+			<name>Stables (High)</name>
+			<category>Stables</category>
+			<lp>1</lp>
+			<allowed>High,Luxury</allowed>
+			<bonus>
+				<selecttext />
+			</bonus>
+			<source>SR5</source>
+			<cost>1000</cost>
+			<page>0</page>
+		</quality>
+		<quality>
+			<id>1e84980c-7d00-4669-9dc8-771a47d2ab7c</id>
+			<name>Stables (Luxury)</name>
+			<category>Stables</category>
+			<lp>1</lp>
+			<allowed>Luxury</allowed>
+			<bonus>
+				<selecttext />
+			</bonus>
+			<source>SR5</source>
+			<cost>2000</cost>
+			<page>0</page>
+		</quality>
+		<quality>
+			<id>0eb2a3ae-f74d-4133-b2a1-45578d268c7f</id>
+			<name>Stables (Specialized)</name>
+			<category>Stables</category>
+			<lp>1</lp>
+			<bonus>
+				<selecttext />
+			</bonus>
+			<source>SR5</source>
+			<cost>10000</cost>
+			<page>0</page>
+		</quality>
+		<quality>
+			<id>acb1c201-5fc4-4e74-adf2-7ea8570b0507</id>
+			<name>DocWagon Contract, Basic (Enhanced Medical Services I)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>4500 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>c2a38e8a-1b46-4dc4-8b76-e4c173b422c4</id>
+			<name>DocWagon Contract, Basic (Enhanced Medical Services II)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>4000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>474eeac0-e1b2-4b1c-adb3-49a961568d1c</id>
+			<name>DocWagon Contract, Basic (Enhanced Medical Services III)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>3500 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>b3d0b9f0-a1b2-49bc-82b5-ebf01629180d</id>
+			<name>DocWagon Contract, Basic (Enhanced Medical Services IV)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>3000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>392d1aba-9457-43f8-a774-cff900f28fa1</id>
+			<name>DocWagon Contract, Basic (Enhanced Medical Services V)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>2500 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>af6d38f3-696f-43ed-8487-ee9f3a23d9b8</id>
+			<name>DocWagon Contract, Basic (Enhanced Medical Services VI)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>2000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>9725614e-d81e-4053-90d4-d5d8ab65f37e</id>
+			<name>DocWagon Contract, Gold (Enhanced Medical Services I)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>22500 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>f011faba-f4a9-4463-a14f-82c03863f06e</id>
+			<name>DocWagon Contract, Gold (Enhanced Medical Services II)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>20000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>76065672-6bcb-4e6f-b8e2-d1c25485d3af</id>
+			<name>DocWagon Contract, Gold (Enhanced Medical Services III)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>17500 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>3af4723e-e9c6-4ddd-81d4-84ed9110c6ee</id>
+			<name>DocWagon Contract, Gold (Enhanced Medical Services IV)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>15000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>a0ebe779-0b8e-417a-927a-5184c91f8c04</id>
+			<name>DocWagon Contract, Gold (Enhanced Medical Services V)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>12500 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>d5361a53-7a4f-48a4-9dd0-a289424614b5</id>
+			<name>DocWagon Contract, Gold (Enhanced Medical Services VI)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>10000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>2f6cf835-caee-48cd-ac22-eb41b1a3efe0</id>
+			<name>DocWagon Contract, Platinum (Enhanced Medical Services I)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>45000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>d451acde-5270-4a1f-8b33-f86b4f86100f</id>
+			<name>DocWagon Contract, Platinum (Enhanced Medical Services II)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>40000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>de7a91b4-b9f3-40d3-b056-1c1fb236172e</id>
+			<name>DocWagon Contract, Platinum (Enhanced Medical Services III)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>35000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>81b7e5be-36be-43c2-9d2f-316557f08d6f</id>
+			<name>DocWagon Contract, Platinum (Enhanced Medical Services IV)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>30000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>7093013b-a54e-4be1-944b-13031916c025</id>
+			<name>DocWagon Contract, Platinum (Enhanced Medical Services V)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>25000 div 12</cost>
+			<source>SR5</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>7325409f-ce2a-47f2-9d1b-019f7ee2842b</id>
+			<name>DocWagon Contract, Platinum (Enhanced Medical Services VI)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>20000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>88e29804-cc42-4090-9787-eeba72522f35</id>
+			<name>DocWagon Contract, Super-Platinum (Enhanced Medical Services I)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>90000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>b1eebd77-4de0-439d-9308-b5f5f925419e</id>
+			<name>DocWagon Contract, Super-Platinum (Enhanced Medical Services II)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>80000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>7edd1256-0e63-449f-b4c5-b8482ae358ca</id>
+			<name>DocWagon Contract, Super-Platinum (Enhanced Medical Services III)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>70000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>5ba11a90-662f-4948-87c3-aa8752dfe104</id>
+			<name>DocWagon Contract, Super-Platinum (Enhanced Medical Services IV)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>60000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>c3907ad9-381b-4d4e-a9f3-bef1a4ffbe7d</id>
+			<name>DocWagon Contract, Super-Platinum (Enhanced Medical Services V)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>50000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>265b5626-b5be-4513-938f-fe17ad6d84e6</id>
+			<name>DocWagon Contract, Super-Platinum (Enhanced Medical Services VI)</name>
+			<category>Enhanced Medical Services</category>
+			<lp>0</lp>
+			<cost>40000 div 12</cost>
+			<source>ZDR</source>
+			<page>450</page>
+		</quality>
+		<quality>
+			<id>57119c1d-8d9c-4f0a-aded-07764239b443</id>
+			<name>Additional Funds</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<allowed>Low, Medium, High</allowed>
+			<cost>-1000</cost>
+			<limit>25</limit>
+			<source>ZDR</source>
+			<page>1</page>
+			<required>
+				<allof>
+					<characterquality>Additional Funds</characterquality>
+				</allof>
+			</required>
+		</quality>
+		<quality>
+			<id>ff1e7256-8ec7-4f71-8de3-e0f74060ba4a</id>
+			<name>Garage (Boat (Body 11 or higher))</name>
+			<category>Entertainment - Asset</category>
+			<lp>2</lp>
+			<cost>1500</cost>
+			<allowed>High,Luxury</allowed>
+			<allowmultiple />
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>677b3688-60c4-4cea-b9dc-bf4a16849764</id>
+			<name>Cramped Garage (Boat (Body 11 or higher))</name>
+			<category>Entertainment - Asset</category>
+			<lp>2</lp>
+			<cost>1350</cost>
+			<allowed>High,Luxury</allowed>
+			<allowmultiple />
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>25b5f277-f0cc-471b-ae16-c95d3066c283</id>
+			<name>Personal runway for non-Vtol</name>
+			<category>Entertainment - Asset</category>
+			<lp>1</lp>
+			<cost>2000</cost>
+			<allowed>Luxury</allowed>
+			<allowmultiple />
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>b53260a9-12f3-401d-9cf7-db8a975e4f79</id>
+			<name>Personal ManaLine (R1)</name>
+			<category>Entertainment - Asset</category>
+			<lp>2</lp>
+			<cost>2500</cost>
+			<allowed>Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>2ef144c5-5810-440c-85f5-5d497ecd75a4</id>
+			<name>Personal ManaLine (R2)</name>
+			<category>Entertainment - Asset</category>
+			<lp>3</lp>
+			<cost>5000</cost>
+			<allowed>High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>e12bc78d-72d9-4a2d-bd43-cdf747a56cd2</id>
+			<name>Personal ManaLine (R3)</name>
+			<category>Entertainment - Asset</category>
+			<lp>3</lp>
+			<cost>10000</cost>
+			<allowed>Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>3cfa5341-d58d-4151-9e51-fd8cc8880e06</id>
+			<name>Resonance Well (R1)</name>
+			<category>Entertainment - Asset</category>
+			<lp>2</lp>
+			<cost>2500</cost>
+			<allowed>Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>c372db81-59f2-4e1d-a01d-7ddf509820a0</id>
+			<name>Resonance Well (R2)</name>
+			<category>Entertainment - Asset</category>
+			<lp>3</lp>
+			<cost>5000</cost>
+			<allowed>High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>666fc13e-9f50-4a1d-b7fc-638d8d9ee753</id>
+			<name>Resonance Well (R3)</name>
+			<category>Entertainment - Asset</category>
+			<lp>3</lp>
+			<cost>10000</cost>
+			<allowed>Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>1dfab628-4cc3-46e9-8184-ac0dee9e00af</id>
+			<name>Feng Shui (R1)</name>
+			<category>Entertainment - Asset</category>
+			<lp>2</lp>
+			<cost>2500</cost>
+			<allowed>Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>d8c0b30b-c465-45a5-b991-87969e3d72e1</id>
+			<name>Feng Shui (R2)</name>
+			<category>Entertainment - Asset</category>
+			<lp>3</lp>
+			<cost>5000</cost>
+			<allowed>High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>de04771b-f88b-4344-8bfc-dd5ae5790545</id>
+			<name>Feng Shui (R3)</name>
+			<category>Entertainment - Asset</category>
+			<lp>3</lp>
+			<cost>10000</cost>
+			<allowed>Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>e06e2768-0ed4-46c1-b80f-18e6248d7667</id>
+			<name>Astral repellant</name>
+			<category>Entertainment - Asset</category>
+			<lp>2</lp>
+			<cost>2000</cost>
+			<allowed>Low,Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>faedb301-1c63-4dab-9435-40e2d62941d4</id>
+			<name>Free Access</name>
+			<category>Entertainment - Asset</category>
+			<lp>2</lp>
+			<cost>2000</cost>
+			<allowed>Low,Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>bfb566df-3ec4-4912-b8b7-a31afba71cbc</id>
+			<name>Friendly Neighbours</name>
+			<category>Entertainment - Asset</category>
+			<lp>1</lp>
+			<allowed>Street,Squatter,Low,Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>9ea321bb-3ea5-422f-b606-9b195464a341</id>
+			<name>Critter Friendly Adaptation</name>
+			<category>Entertainment - Asset</category>
+			<lp>1</lp>
+			<cost>1000</cost>
+			<allowed>Street,Squatter,Low,Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>e420cb4d-6415-4624-a133-6b27c9452d34</id>
+			<name>Well made</name>
+			<category>Entertainment - Asset</category>
+			<lp>1</lp>
+			<allowed>Medium,High,Luxury</allowed>
+			<source>ZDR</source>
+			<page>1</page>
+		</quality>
+		<quality>
+			<id>72e13f07-4582-4c4e-935b-5c0938ad899a</id>
+			<name>Trust Fund</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<allowed>Low, Medium, High</allowed>
+			<multiplier>-100</multiplier>
+			<required>
+				<oneof>
+					<characterquality>Trust Fund I</characterquality>
+					<characterquality>Trust Fund II</characterquality>
+					<characterquality>Trust Fund III</characterquality>
+					<characterquality>Trust Fund IV</characterquality>
+				</oneof>
+			</required>
+			<source>RF</source>
+			<page>151</page>
+		</quality>
+		<quality>
+			<id>e0297b67-eece-4d36-838c-0b6a34fb70be</id>
+			<name>BTB Luxury Lifestyle Discount (90)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>-90000</cost>
+			<required>
+				<allof>
+					<lifestyle>Luxury</lifestyle>
+				</allof>
+			</required>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>645af9ea-e9c8-46f1-b501-7fc1a9888a8a</id>
+			<name>BTB High Lifestyle Discount (5)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>-5000</cost>
+			<required>
+				<allof>
+					<lifestyle>High</lifestyle>
+				</allof>
+			</required>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>32291978-a1ae-4cfe-9abc-679cd7ffdeba</id>
+			<name>BTB Medium Lifestyle Discount (3)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>-3000</cost>
+			<required>
+				<allof>
+					<lifestyle>Medium</lifestyle>
+				</allof>
+			</required>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>15acae08-d0c6-4911-9ffc-beac60ef7f21</id>
+			<name>BTB Low Lifestyle Discount (2)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>-1500</cost>
+			<required>
+				<allof>
+					<lifestyle>Low</lifestyle>
+				</allof>
+			</required>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>e231dc1f-9f1f-4370-8bc6-712c849ce6fa</id>
+			<name>BTB Squatter Lifestyle Discount (90)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>-500</cost>
+			<required>
+				<allof>
+					<lifestyle>Squatter</lifestyle>
+				</allof>
+			</required>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>002f065f-59d2-484d-aada-bdf4513e24e8</id>
+			<name>Symbiotes (R1)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>200</cost>
+			<forbidden>
+				<oneof>
+					<lifestyle>High</lifestyle>
+					<lifestyle>Luxury</lifestyle>
+				</oneof>
+			</forbidden>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>f94d030c-f2de-4e5a-ac15-c782531ac108</id>
+			<name>Symbiotes (R2)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>400</cost>
+			<forbidden>
+				<oneof>
+					<lifestyle>High</lifestyle>
+					<lifestyle>Luxury</lifestyle>
+				</oneof>
+			</forbidden>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>1f08e101-894e-43b9-9cb2-b370beccdeee</id>
+			<name>Symbiotes (R3)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>600</cost>
+			<forbidden>
+				<oneof>
+					<lifestyle>High</lifestyle>
+					<lifestyle>Luxury</lifestyle>
+				</oneof>
+			</forbidden>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+		<quality>
+			<id>104fba4c-e095-4746-be6b-14b0e0862e6a</id>
+			<name>Symbiotes (R4)</name>
+			<category>Positive</category>
+			<lp>0</lp>
+			<cost>800</cost>
+			<forbidden>
+				<oneof>
+					<lifestyle>High</lifestyle>
+					<lifestyle>Luxury</lifestyle>
+				</oneof>
+			</forbidden>
+			<source>BTB</source>
+			<page>164</page>
+		</quality>
+	</qualities>
 </chummer>
